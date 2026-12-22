@@ -8,7 +8,7 @@ FATEC Ourinhos - SP <br>
   <img src="https://skillicons.dev/icons?i=js,ts,css,html,vue,react,tailwind,git" />
 </p>
 
-<h3 align="left">📊 Estatísticas</h3>
+<h3 align="center">📊 Estatísticas</h3>
 
 <div align="left">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BrunaAMonteiro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
