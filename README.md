@@ -22,9 +22,9 @@ FATEC Ourinhos - SP <br>
   <a href="https://www.linkedin.com/in/bruna-monteiro-03b5a7307/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  <a href="mailto:brunaaraujom31@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=brunaaraujom31@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
+</a>
 </p>
 
 
