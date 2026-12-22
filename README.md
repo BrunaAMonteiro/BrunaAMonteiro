@@ -4,7 +4,7 @@ Estudante de Análise e Desenvolvimento de Sistemas <br>
 FATEC Ourinhos - SP <br>
  dev front-end
 </p>
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,css,html,vue,react,tailwind,git" />
 </p>
 
