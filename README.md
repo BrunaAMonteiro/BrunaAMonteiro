@@ -5,7 +5,7 @@ FATEC Ourinhos - SP <br>
  dev front-end
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,css,html,vue,react,tailwind,git" />
+  <img src="https://skillicons.dev/icons?i=js,ts,css,html,vue,react,tailwind,git,vscode" />
 </p>
 
 <h3 align="center">📊 Estatísticas</h3>
