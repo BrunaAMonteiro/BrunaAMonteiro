@@ -4,11 +4,15 @@ Estudante de Análise e Desenvolvimento de Sistemas <br>
 FATEC Ourinhos - SP <br>
  dev front-end
 </p>
-<div align="center">
-  <img height="30" width="40"
-       src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img height="35" width="35"
-       src="https://avatars.githubusercontent.com/u/6128107?s=280&v=4">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,css,html,vue,react,tailwind,git" />
+</p>
+
+<h3 align="left">📊 Estatísticas</h3>
+
+<div align="left">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BrunaAMonteiro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunaAMonteiro&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
