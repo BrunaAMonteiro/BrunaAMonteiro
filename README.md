@@ -2,7 +2,7 @@
 
 <h2 align="center">Bruna Monteiro</h2>
 <p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas <br>
+ ADS | Dev front-end <br>
   FATEC Ourinhos - SP <br>
   dev front-end 
 </p>
