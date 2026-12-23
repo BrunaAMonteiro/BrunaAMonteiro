@@ -4,7 +4,7 @@
 <p align="center">
  ADS | Dev front-end <br>
   FATEC Ourinhos - SP <br>
-  Claude AI <br>
+  
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,tailwind,vscode,vue,git" />
