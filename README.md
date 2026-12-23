@@ -13,7 +13,7 @@
 <h3 align="center"> Estatísticas</h3>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BrunaAMonteiro&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=292D3E&title_color=FF8AC4&text_color=FFD6E7&icon_color=C7A6FF&hide=prs,issues,contribs&hide_rank=true&custom_title=De%20volta%20aos%20c%C3%B3digos%20%F0%9F%8E%80" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BrunaAMonteiro&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=292D3E&title_color=FF8AC4&text_color=FFD6E7&icon_color=C7A6FF&hide=prs,issues,contribs&hide_rank=true" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunaAMonteiro&layout=compact&hide_border=true&bg_color=292D3E&title_color=FF8AC4&text_color=FFD6E7" />
 </div>
 
